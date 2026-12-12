@@ -1,0 +1,31 @@
+# MATLAB & Simulink
+*.asv
+*.autosave
+*.m~
+*.slx.autosave
+*.slx.r20*
+*.mdl.autosave
+*.mdl.r20*
+*.slxc
+*.mex*
+*.p
+*.log
+
+# Simulink build & cache directories
+slprj/
+sfprj/
+codegen/
+*_ert_rtw/
+*_grt_rtw/
+*_sfcn_rtw/
+simulink_cache/
+
+# Large temporary training checkpoints (keep final trained agents selectively)
+savedAgents/
+*.tmp
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
